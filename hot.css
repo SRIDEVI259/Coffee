@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0 0 0;
+}
+
+.logo{
+    font-size:x-large;
+    color: rgb(100, 64, 28);
+}
+
+.logo img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.nav-items ul{
+    display: flex;
+}
+
+.nav-items ul li{
+    list-style: none;
+    margin: 30px;
+}
+
+.nav-items ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight:500;
+}
+
+.nav-items ul li a:hover{
+    transition: 1s;
+    color:rgb(100, 64, 28);
+}
+
+.body-img {
+    background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(imgs/h1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+    text-align: center;
+    padding: 200px;
+}
+ .body-img p{
+    color:rgba(255, 255, 255, 0.7);
+}
+
+.body-img h3 {
+    color:rgba(175, 101, 27,0.7);
+}
+
+.body-img button{
+    padding: 3px;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    color: #fff;
+    margin: 5px;
+}
+
+.body-img button:hover{
+    transition: 0.5s;
+    background-color: rgb(95, 52, 9);
+    letter-spacing: 1px;
+}
+
+.my-btn{
+    text-decoration: none;
+    border: 1px solid rgb(95, 52, 9) ;  
+    background-color:rgb(95, 52, 9);
+    border-radius: 5px;
+    padding: 3px;
+    color: #fff;
+}
+
+.my-btn:hover{
+    transition: 0.5s;
+    letter-spacing: 1px;
+    color: #fff;
+    padding: 5px;
+}
+
+.footer{
+    background-color: rgb(100, 64, 28);
+    display: flex;
+    justify-content: space-evenly;
+    color: #fff;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.footer .col img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+.col i{
+    margin: 10px;
+}
+
+.col p,.col{
+    font-size: x-large;
+    text-align: center;
+}
+
+.col a{
+    text-decoration: none;
+    color: #fff;
+    font-size: medium;
+}
+
+.col a:hover{
+    color: #fff;
+}
+
+.copy{
+    background-color: rgb(100, 64, 28);
+    color: #fff;
+    text-align: center;
+    border-top: 1px solid;
+    padding: 10px;
+}
